@@ -33,11 +33,10 @@ This project is ideal for learning **backend development + Docker fundamentals**
 ```
 .
 ├── server.js            # Express server
-├── database.js          # PostgreSQL connection
+├── db.js                # PostgreSQL connection
 ├── package.json         # Node dependencies & scripts
 ├── Dockerfile           # Docker config for Node app
 ├── docker-compose.yml   # Multi-container setup
-├── test.rest            # API testing (VS Code REST Client)
 └── README.md
 ```
 
@@ -82,7 +81,7 @@ docker compose version
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/Shubhamraj8/dockerized-node-postgres.git
 cd docker-compose-example
 ```
 
@@ -126,8 +125,8 @@ POST /
 Content-Type: application/json
 
 {
-  "name": "James",
-  "location": "23 Hello World Street"
+  "name": "Shubham",
+  "location": "Noida, UP"
 }
 ```
 
@@ -140,11 +139,8 @@ GET /all
 
 ## 🧪 Testing the API
 
-Use one of the following:
-
 - **Postman**
 - **curl**
-- **VS Code REST Client** (recommended)
 
 ---
 
