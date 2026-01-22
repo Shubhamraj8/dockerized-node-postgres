@@ -1,0 +1,27 @@
+{
+  "name": "docker-compose-example",
+  "version": "1.0.0",
+  "description": "A beginner-friendly yet production-oriented backend project demonstrating how to build, Dockerize, and run a **Node.js + Express CRUD API** with a **PostgreSQL database** using **Docker and Docker Compose**.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Shubhamraj8/dockerized-node-postgres.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Shubhamraj8/dockerized-node-postgres/issues"
+  },
+  "homepage": "https://github.com/Shubhamraj8/dockerized-node-postgres#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.11",
+    "pg": "^8.17.2"
+  }
+}
